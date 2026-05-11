@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "app/profile/page.jsx", "app/login/page.jsx"  ],
   "exclude": ["node_modules"]
 }

@@ -1,0 +1,96 @@
+.W {
+  width: 100%;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+
+  background: url("/about.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.btn {
+  position: absolute;
+  top: 40px;
+  left: 20px;
+
+  padding: 8px 18px;
+  border-radius: 20px;
+
+  color: white;
+  text-decoration: none;
+
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  transition: all 0.3s ease; /* lebih clean */
+
+  z-index: 10; /* penting biar nggak ketimpa */
+  cursor: pointer; /* biar kerasa clickable */
+}
+
+.btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.08);
+}
+.kotak {
+    position: relative;
+}
+
+.arahan {
+    text-align: start;
+  margin-top: 120px;
+  color: white;
+  align-items: center;
+  margin-left: 50px;
+  max-width: 1100px;
+  font-size: 22px;
+  
+}
+
+.judul2 {
+  color: white;
+  font-size: 40px;
+  letter-spacing:3px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.H {
+    color: #1FDAAD;
+}
+
+.arahan h2 {
+    margin: 10px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+     font-weight: 100;
+
+}
+@keyframes slideFadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+  70% {
+    opacity: 1;
+    transform: translateY(-8px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .arahan {
+    margin-top: 80px;
+    margin-left: 20px;
+    font-size: 18px;
+  }
+
+  .judul2 {
+    font-size: 32px;
+  }
+}

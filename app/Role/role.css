@@ -1,0 +1,74 @@
+.Q {
+    width: 100%;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+
+  background: url("/normal.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.logo {
+  width: 200px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.judul2 {
+    color: white;
+    font-size: 40px;
+    letter-spacing:3px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.role {
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    gap: 40px; /* lebih aman dari 80px */
+    margin-top: 80px;
+    width: 100%;
+    flex-wrap: wrap; /* biar gak maksa di layar kecil */
+}
+
+.ava {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: white;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ava img {
+    width: 100%; /* FIX dari 101% */
+    height: 100%;
+    object-fit: cover;
+}
+
+.tar {
+    transition: all 0.3s ease;
+}
+
+.tar:hover {
+    transform: scale(1.05);
+    filter: drop-shadow(0 0 20px white);
+}
+
+/* optional biar lebih smooth di HP */
+@media (max-width: 768px) {
+    .role {
+        gap: 20px;
+    }
+
+    .ava {
+        width: 180px;
+        height: 180px;
+    }
+}

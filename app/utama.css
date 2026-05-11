@@ -1,0 +1,143 @@
+.Bg {
+  width: 100%;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+
+  background: url("/Home.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.judul {
+  color: white;
+  font-size: 60px;
+  letter-spacing: 2px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.arah {
+  text-align: center;
+  margin-top: 60px;
+  color: white;
+  align-items: center;
+}
+
+.arah p {
+  letter-spacing: 1px;
+  font-size: 20px;
+  font-weight: 100;
+  width: 800px;
+  margin: 5px auto;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.warna {
+  color: #1FDAAD;
+}
+
+/* ✅ FIX BUTTON */
+.aboutBtn {
+  display: inline-block;
+
+  padding: 8px 18px;
+  border-radius: 20px;
+
+  color: white;
+  text-decoration: none;
+
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(255,255,255,0.2);
+   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+ letter-spacing: 1px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.aboutBtn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.08);
+}
+
+/* container */
+.atur {
+  position: relative;
+  display: block;
+  margin: 20px auto;
+  text-align: center;
+}
+
+@keyframes floatInFix {
+  0% {
+    opacity: 0;
+    transform: translateY(25px) scale(0.97);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.notifCard {
+  position: fixed;
+  top: 80px;
+  right: 20px;
+  z-index: 9999;
+}
+
+.notifContent {
+   display: flex;
+  align-items: center;
+ gap: 8px;
+  background: #0d4a44;
+  border: 1px solid rgba(42,157,143,0.5);
+  color: #e0f2ef;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13.5px;
+  padding: 12px 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+  animation: slideIn 0.3s ease;
+ 
+}
+
+@keyframes pop {
+  from { transform: translateY(-10px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 600px) {
+  .notifCard {
+    top: 100px;
+    right: 10px;
+    padding: 12px 16px;
+  }
+
+  .notifContent {
+    font-size: 13px;
+  }
+   
+  .arah p {
+    width: 90%;
+    font-size: 18px;
+  }
+  
+
+
+}

@@ -1,0 +1,321 @@
+/* =========================
+   NAVBAR BASE
+========================= */
+.navbar {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 64px;
+  padding: 0 28px;
+  background: transparent;
+  border-bottom: none;
+  z-index: 1100;
+}
+
+/* =========================
+   LOGO
+========================= */
+.navLeft {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* ✅ Logo desktop — panjang */
+.logoDesktop {
+  height: 110px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* ✅ Logo mobile — ikon kecil */
+.logoMobile {
+  height: 80px;
+  width: 80px;
+  object-fit: cover;
+  display: block;
+  border-radius: 10px;
+  position: absolute;
+}
+
+/* =========================
+   CENTER MENU (DESKTOP)
+========================= */
+.navCenter {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.navCenter a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 17.5px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  transition: background 0.2s, color 0.2s;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  letter-spacing: 1px;
+}
+
+.navCenter a:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+
+/* =========================
+   RIGHT SIDE
+========================= */
+.navRight {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* =========================
+   CONTACT BUTTON
+========================= */
+.contactBtn {
+  padding: 7px 16px;
+  border-radius: 19px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  background: rgba(255, 255, 255, 0.06);
+  border: 0.5px solid rgba(255, 255, 255, 0.15);
+  transition: background 0.2s, border-color 0.2s;
+  letter-spacing: 0.2px;
+}
+
+.contactBtn:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+/* =========================
+   DROPDOWN
+========================= */
+.dropdown {
+  position: relative;
+}
+
+.menuBtn {
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 17.5px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  transition: background 0.2s, color 0.2s;
+  letter-spacing: 1px;
+}
+
+.menuBtn:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+
+.arrow {
+  transition: transform 0.25s ease;
+  opacity: 0.5;
+}
+
+.arrow.rotate {
+  transform: rotate(180deg);
+}
+
+.dropdownMenu {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  background: rgba(10, 30, 25, 0.92);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 0.5px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 160px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+  animation: dropIn 0.18s ease;
+}
+
+@keyframes dropIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.dropdownMenu a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 13px;
+  padding: 8px 12px;
+  border-radius: 7px;
+  transition: background 0.15s, color 0.15s;
+}
+
+.dropdownMenu a:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+
+/* =========================
+   MOBILE BUTTON
+========================= */
+.menuButton {
+  font-size: 22px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 0.5px solid rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  cursor: pointer;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.menuButton:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* =========================
+   PROFILE ICON
+========================= */
+.profileIcon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 0.5px solid rgba(255, 255, 255, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 14px;
+  text-decoration: none;
+  transition: background 0.2s, border-color 0.2s, all 0.2s;
+}
+
+.profileIcon:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.25);
+  transform: scale(1.08);
+  filter: drop-shadow(1px 1px 10px #ffffffdf);
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50px;
+  object-fit: cover;
+}
+
+/* =========================
+   MOBILE
+========================= */
+@media (max-width: 768px) {
+
+  .navbar {
+    padding: 0 16px;
+  }
+
+  .menuButton {
+    display: flex;
+    z-index: 1200;
+  }
+
+  /* ✅ Sembunyikan Contact Us di mobile biar tidak sesak */
+  .contactBtn {
+    display: none;
+  }
+
+  .navCenter {
+    position: fixed;
+    top: 64px;
+    left: 0;
+    width: 100%;
+    height: calc(100vh - 64px);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    padding: 16px 12px;
+    background: rgba(5, 20, 18, 0.96);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border-top: 0.5px solid rgba(255, 255, 255, 0.08);
+    transform: translateX(100%);
+    opacity: 0;
+    visibility: hidden;
+    transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
+    z-index: 1050;
+    pointer-events: auto;
+  }
+
+  .navCenter.active {
+    transform: translateX(0);
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .navCenter a,
+  .menuBtn {
+    width: 100%;
+    font-size: 14px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    color: #ffffff;
+    pointer-events: auto;
+  }
+
+  .navCenter a:hover,
+  .menuBtn:hover {
+    background: rgba(255, 255, 255, 0.06);
+    color: #fff;
+  }
+
+  .dropdownMenu {
+    position: static;
+    background: rgba(255, 255, 255, 0.04);
+    border: 0.5px solid rgba(255, 255, 255, 0.08);
+    box-shadow: none;
+    margin-top: 2px;
+  }
+
+  .dropdownMenu a {
+    pointer-events: auto;
+  }
+
+  .navOverlay {
+    position: fixed;
+    top: 64px;
+    left: 0;
+    width: 100%;
+    height: calc(100vh - 64px);
+    background: rgba(0, 0, 0, 0.3);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+    z-index: 999;
+  }
+
+  .navOverlay.active {
+    opacity: 1;
+    pointer-events: all;
+  }
+}
